@@ -78,3 +78,74 @@ This edition is dedicated to Raymond Carhart, “The Father of Audiology.” We 
 
 It is worth noting that Laura Wilber has contributed to each edition of the Handbook since the ﬁrst edition in 1972. She herself was honored by the editors of the HOCA in the previous edition by dedicating the book to her and to three other audiologists. 
 值得注意的是，自1972年第一版以来，劳拉·威尔伯对每一版都有贡献。在前一版中，HOCA的编辑们把这本书献给了她和其他三位听力学家，以此向她表示敬意。
+SECTIONS, CHAPTERS, AND CONTRIBUTORS
+部分、章节和撰稿人
+
+The strength of HOCA has always been the knowledge and expertise of the contributors in the many aspects of audiology. They have both clinical and research credentials in the topics they write about and most are also professors who are proﬁcient in communicating with students. Audiologists looking down the list of contributors will recognize familiar and highly respected colleagues. They have contributed much to the ﬁeld in the past and now contribute again by providing important and readable materials for both colleagues and students. We have made every effort to provide up-to-date, accurate, and clinically applicable information. 
+HOCA的优势是有一批在听力学的许多领域有一定知识和专业技能的撰稿人。他们在所参写的主题中都有临床和研究方面的经历，而且大多数人还是擅长与学生交流的教授。从听力学家撰稿者名单上往下看，会认出熟悉的、受人尊敬的同僚。他们过去为这个领域做出了很多贡献，现在通过为同僚和学生提供重要且可读性强的材料再次做出贡献。我们已尽一切努力提供最新，准确和临床适用的信息。
+
+Each of the four main editors of this book has a distinguished record of teaching, research, writing, and clinical work. Each one took responsibility for signiﬁcant portions of the book. Linda Hood helped to edit the Sixth Edition and decided to go “another round.” Her chapters deal primarily with physiological methods for audiologic diagnosis. Marshall Chasin, our ﬁrst Canadian editor, edited the chapters dealing with ampliﬁcation and other technical aspects. Kim Tillery edited the chapters dealing with central auditory processing disorders and shared in the ﬁnal editing of all chapters. Kristina English edited the basic chapters and those dealing with rehabilitation. Jack Katz reviewed all of the chapters and saw to the overall manuscript issues. 
+本书的四位主编都有着突出的教学，研究，写作和临床工作经历。每个人都对本书的重要部分负责。琳达·胡德曾帮助编辑了第六版并决定“再来一轮”。她的章节主要讨论听力诊断的生理学方法。我们的第一位加拿大编辑马歇尔·查辛，负责编辑有关扩音器和其他技术方面的章节。金·蒂勒里编辑了有关中枢听觉处理障碍的章节，并参与了所有章节的最终编辑。克里斯汀娜·英格利斯编辑了基本章节和有关康复的章节。杰克·凯茨审阅了所有的章节，并查看了手稿的所有问题。
+
+The Handbook is divided into four sections. There are eight chapters dealing with Introduction, Basic Tests, and Principles. A chapter that summarizes diagnostic audiology and brings together the various contributions has been added in this edition. Other top-notch audiologists wrote on Puretone Air Conduction, Bone Conduction, and Speech Audiometry, as well as Masking and Case History. 
+手册分为四个部分。涉及引言、基本测试和原则的内容有八章。本版增加了一章，总结了诊断听力学，并汇集了各种成果。其他顶尖的听力学家写了关于纯音空气传导，骨传导，言语测听法，以及掩蔽和病史。
+
+The second section is made up of 14 chapters dealing with Physiologic Principles and Measures. This section of the book includes auditory measures starting with the conductive mechanism up to the brain and vestibular measures that assess from the inner ear to the brain. Some chapters include specialty areas such as intraoperative monitoring and therapy for vestibular disorders. Some of the most pronounced advances in recent years have been made in these areas.
+第二部分由14章组成，涉及生理学原理和方法。本书的这一部分包括从传导机制开始到大脑和前庭测量来达到对内耳到大脑的评估。一些章节包括特殊领域，如术中监测和前庭疾病的治疗。近年来在这些领域取得了一些特别显著的进展。
+
+The third section is devoted to a wide variety of Special Populations. It contains 14 chapters beginning with Newborn Hearing Screening, Assessment of Hearing Loss in Children and Educational Audiology and ends with Hearing Loss in the Elderly, Tinnitus/Hyperacusis, and Tele-Audiology. Four chapters deal with Central Auditory Processing Disorders and Central Auditory Functions.
+第三部分专门讨论各种特殊人群的研究。包含14章，从新生儿听力筛查、儿童听力损失评估和教育听力学开始，以老年人听力损失、耳鸣/听觉过敏和远程听力学结束。有四个章节涉及中枢听觉处理障碍和中枢听觉功能。
+
+The ﬁnal section, Management of Hearing Disorders, is made up of 10 chapters. Five of the chapters deal with hearing aids and cochlear implants, two focus on management, and two more are on Room Acoustics and Assistive Technologies as well as Building a Successful Audiologic Practice. In addition, for the ﬁrst time we will have a chapter dealing with infection control in audiology practice that was written by A.U. Bankaitis. This important topic relates to all aspects of audiology that deal with clinical patients and/or research subjects. 
+最后一部分，听力障碍管理，由10章组成。其中五章涉及助听器和人工耳蜗植入，两个专注于管理，另外两个专注于室内声学和辅助技术以及建立成功的听力实践。此外，我们首次将有一章涉及讨论听力学实践中的感染控制，该章由班凯提斯撰写。这个重要话题涉及与听力学有关的临床患者和/或研究对象的所有方面。
+
+Sadly, during the writing of the chapter on electrocochleography with Rosamaria Santarelli, contributor Edoardo Arslan passed away. He was both her co-author and mentor.
+遗憾的是，在与罗莎玛丽亚·桑塔雷利合著有关耳蜗电图的章节时，撰稿者埃多·阿尔斯兰去世了。他既是她的合著者，也是她的导师。
+
+NEW FEATURES 
+新特性
+
+Six new chapters have been introduced in the seventh edition. They are Diagnostic Audiology, The Dizzy Patient and Vestibular Rehabilitation, Newborn Hearing Screening, Genetic Hearing Loss, Tele-Audiology, and Infection Control. At the close of every chapter is a new section called Food for Thought, which encourages readers to interact more deeply with the text.
+第七版引入了六个新章节。它们是诊断听力学、眩晕患者和前庭康复、新生儿听力筛查、遗传性听力损失、远程听力学和感染控制。每一章的末尾都有一个新的章节叫做“引人深思的事情”，鼓励读者与内容进行更深入的互动。
+
+The Point
+Point公司
+
+In this edition of this Handbook we have added supplemental materials (e.g., extended references and case studies) on thePoint companion website at http://thepoint.lww.com/ Katz7e.
+在本手册的这个版本中，我们在Point伙伴网站http://thepoint.lww.com/Katz7e上添加了补充材料（例如，扩展参考资料和案例研究）。
+
+TERMINOLOGY 
+术语
+
+The following is an explanation of some of the spelling conventions used in the HOCA and brieﬂy why we chose them. Further discussion may be found in Chapter 1.
+以下是对HOCA中使用的一些拼写习惯的解释，并简要说明了我们选择它们的原因。进一步的讨论可以在第一章找到。
+
+Compound Words 
+复合词
+
+In clinical audiology, as well as in English generally, compound words (two words written as one) are common. Compound words are simpliﬁcations of words that are frequently used together. For example, brain and stem are combined in the term auditory brainstem response. When two words are frequently used together to express a certain meaning, in time, they may be connected by a hyphen and eventually joined together into a single word (base ball, base-ball, baseball).
+在临床听力学，以及一般英语中，复合词（两个词合写为一个）是常见的。复合词是经常一起使用的词的简化。例如，大脑和脑干结合在一起称为听觉脑干反应。当两个词经常一起使用来表达某种意思时，经过一段时间后它们可能由连字符连接起来，到最后组合成一个单词（base ball, base-ball, baseball）。
+
+PURETONE 
+纯音
+
+The terms pure tone and pure-tone are constantly used in audiology with or without a hyphen. This has encouraged us to combine them into a compound word, puretone. By choosing a single word it eliminates the inconstancies that we see when they are used or misused with or without a hyphen.
+有或者没有连字符的术语纯音（pure tone and pure-tone）在听力学中经常使用。这鼓励我们把它们组合成一个复合词，puretone。通过选择一个单词，它消除了当使用或误用带连字符或不带连字符时的多变情况。
+
+SENSORY/NEURAL 
+感音/神经
+
+On the one hand, while there is good reason to use puretone as a compound word, on the other hand, it would be beneﬁcial for the term sensorineural to be separated into sensory or neural using a slash as we often use for “or” (i.e., sensory/ neural). This makes it clear that the test or result it did not distinguish sensory from neural. From the term sensorineural it is often not clear what is intended as many professionals assume that sensorineural means sensory. This problem has led to important confusions and errors that can be easily remedied by the use of sensory/neural if it is unclear which is indicated (e.g., with no air-bone gap for puretone thresholds we do not know if it is sensory, neural, or both). If the speciﬁc region is identiﬁed (e.g., present Otoacoustic Emissions but absent Middle Latency Response) we indicate that it was speciﬁcally neural or retrocochlear. If it is both we state “both sensory and neural” or just “sensory and neural.”
+一方面，虽然有充分的理由将puretone用作复合词，但另一方面，将sensorineural（感音神经的）一词用斜杠分隔成sensory（感音的）或neural（神经的）一词将是有益的，因为我们经常用斜杠表示“或”（比如感觉/神经）。这清楚地表明测试或结果并没有区分感音和神经。从术语“感音神经”来看，通常不清楚它的用意，正如许多专业人士认为感音神经是指感音的。这个问题已经导致了严重的混淆和错误，如果不清楚是哪一种表现，可以使用感觉/神经来轻松纠正（例如，没有气骨间隙的气导阈值，我们不知道它是感音、神经还是两者都有）。如果确定了特定情况（例如，存在耳声发射，但没有中间潜伏期响应），我们就认为它具体是神经或耳蜗后区。如果两者兼而有之，我们会说“既感音又神经”，或者只是“感音和神经”。
+
+EPILOGUE 
+后记
+
+We are pleased that the Handbook of Clinical Audiology (HOCA) is used widely by audiologists around the world. Interestingly when the HOCA ﬁrst came out in 1972, we were living in the Turkish Republic. There the word hoca means a religious leader or a revered teacher. While HOCA is certainly not a religious leader, we do hope it will be a revered teacher for the many students and colleagues that read this book.
+我们很高兴《临床听力学》（HOCA）被世界各地的听力学家所使用。有趣的是，HOCA在1972年首次问世时，我们住在土耳其共和国。在那里，hoca这个词的意思是宗教领袖或受人尊敬的老师。虽然HOCA肯定不是宗教领袖，但我们确实希望它能成为读过这本书的许多学生和同僚尊敬的老师。
+
+ACKNOWLEDGMENTS
+致谢
+
+We would like to thank the editors of Wolters Kluwer, especially Linda Francis and Meredith Brittain, not only for their ﬁne editing of this book but also for advising us and keeping us to our deadlines. We would like to mention the following colleagues and other individuals who also helped us in many ways to make the Handbook as high quality a text and reference book that we could. They are Mark Chertoff, Robin Gashler, Jay Hall, Amy Lane, Larry Medwetsky, Marcello Peppi, Lynden Ronsh, and Natalie Turek. In addition, I appreciate the tremendous support from my family and would like to highlight those who made special contributions to the completion of this edition. They are Eric Kaseff, Lainie Kaseff, Mark Katz, and Miriam Kaseff. Another member of my family deserves very special mention. My wife Irma Laufer Katz has been heavily involved as reader, advisor, and organizer of most of my projects over the past 58 years. For the Handbook she was also the secretary who kept track of the 46 chapters as they came and went from authors to editors and back again in the various stages of completion. We must certainly mention the many authors who contributed their knowledge and skills to make this Handbook an important contribution to the education and practice of those in the ﬁeld of Audiology. To all of them and, of course, to my fellow editors my thanks and gratitude.
+我们要感谢威科的编辑们，特别是琳达·弗朗西斯和梅雷迪思·布里廷，不仅因为他们对本书进行了精心编辑，而且还为我们提供建议，使我们按时完成任务。我们想提及以下同事和其他个人，他们在很多方面帮助了我们，使“手册”成为高质量的文本和参考书。他们是马克·切尔托夫、罗宾·加什勒、杰伊·霍尔、艾米·莱恩、拉里·梅德韦茨基、马塞洛·佩皮、林登·隆什、娜塔莉·图雷克。此外，我衷心感谢家人给予我的大力支持，并想重点感谢那些为完成本版本做出特殊贡献的人。他们是埃里克·卡塞夫、莱尼·卡塞夫、马克·凯茨、米里亚姆·卡塞夫。我的另一位家庭成员值得特别提及。在过去的58年里，我的妻子埃尔玛·劳弗·凯茨作为读者、顾问和组织者积极参与了我的大部分项目。在本手册的编辑过程中，她也是秘书，记录了46章的来龙去脉，从作者到编辑，再到完成的各个阶段。我们必须要提到许多贡献了他们的知识和技能的作者，使这本手册在对听力学领域的教育和实践方面作出重要贡献。对他们所有人，当然还有我的编辑同事们，我表示感谢和感激。
